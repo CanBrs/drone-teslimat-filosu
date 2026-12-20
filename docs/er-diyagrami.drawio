@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-20T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+    <diagram id="drone-teslimat-er" name="ER Diyagramı - Drone Teslimat Filosu">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1750" pageHeight="1250" math="0" shadow="0">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+        <mxCell id="istasyonlar" value="istasyonlar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="40" y="60" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r0" value="&lt;b&gt;PK&lt;/b&gt;  istasyon_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="26" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r1" value="&lt;b&gt;UQ&lt;/b&gt;  istasyon_adi: VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="48" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r2" value="sehir: VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="70" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r3" value="adres: VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="92" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r4" value="enlem: DECIMAL(9,6)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="114" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r5" value="boylam: DECIMAL(9,6)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="136" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="istasyonlar_r6" value="aktif_mi: TINYINT(1)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="istasyonlar">
+            <mxGeometry y="158" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri" value="drone_modelleri" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="40" y="420" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r0" value="&lt;b&gt;PK&lt;/b&gt;  model_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="26" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r1" value="&lt;b&gt;UQ&lt;/b&gt;  model_adi: VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="48" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r2" value="uretici: VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="70" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r3" value="maks_yuk_kg: DECIMAL(5,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="92" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r4" value="maks_menzil_km: DECIMAL(6,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="114" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r5" value="maks_hiz_kmh: DECIMAL(5,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="136" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="drone_modelleri_r6" value="batarya_kap.: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="drone_modelleri">
+            <mxGeometry y="158" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar" value="dronlar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="400" y="380" width="250" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r0" value="&lt;b&gt;PK&lt;/b&gt;  dron_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="26" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r1" value="&lt;b&gt;UQ&lt;/b&gt;  seri_no: VARCHAR(20)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="48" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r2" value="&lt;b&gt;FK&lt;/b&gt;  model_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="70" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r3" value="&lt;b&gt;FK&lt;/b&gt;  istasyon_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="92" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r4" value="batarya_yuzdesi: TINYINT U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="114" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r5" value="durum: ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="136" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r6" value="toplam_ucus_saati: DECIMAL" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="158" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dronlar_r7" value="son_bakim_tarihi: DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="dronlar">
+            <mxGeometry y="180" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar" value="pilotlar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="40" y="800" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r0" value="&lt;b&gt;PK&lt;/b&gt;  pilot_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="26" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r1" value="ad: VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="48" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r2" value="soyad: VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="70" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r3" value="&lt;b&gt;UQ&lt;/b&gt;  tc_no: CHAR(11)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="92" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r4" value="&lt;b&gt;UQ&lt;/b&gt;  telefon: VARCHAR(15)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="114" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r5" value="ise_giris_tarihi: DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="136" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilotlar_r6" value="aktif_mi: TINYINT(1)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilotlar">
+            <mxGeometry y="158" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilot_yetkinlik" value="pilot_yetkinlik  (M:N)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="400" y="830" width="250" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="pilot_yetkinlik_r0" value="&lt;b&gt;PK/FK&lt;/b&gt;  pilot_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilot_yetkinlik">
+            <mxGeometry y="26" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilot_yetkinlik_r1" value="&lt;b&gt;PK/FK&lt;/b&gt;  model_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilot_yetkinlik">
+            <mxGeometry y="48" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="pilot_yetkinlik_r2" value="yeterlilik_tarihi: DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="pilot_yetkinlik">
+            <mxGeometry y="70" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler" value="musteriler" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="740" y="60" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r0" value="&lt;b&gt;PK&lt;/b&gt;  musteri_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="26" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r1" value="ad: VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="48" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r2" value="soyad: VARCHAR(50)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="70" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r3" value="&lt;b&gt;UQ&lt;/b&gt;  telefon: VARCHAR(15)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="92" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r4" value="&lt;b&gt;UQ&lt;/b&gt;  eposta: VARCHAR(100)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="114" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r5" value="adres: VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="136" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="musteriler_r6" value="kayit_tarihi: DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="musteriler">
+            <mxGeometry y="158" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar" value="rotalar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="740" y="420" width="230" height="202" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r0" value="&lt;b&gt;PK&lt;/b&gt;  rota_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="26" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r1" value="&lt;b&gt;UQ&lt;/b&gt;  rota_adi: VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="48" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r2" value="&lt;b&gt;FK&lt;/b&gt;  kalkis_istasyon_id: INT U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="70" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r3" value="varis_enlem: DECIMAL(9,6)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="92" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r4" value="varis_boylam: DECIMAL(9,6)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="114" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r5" value="mesafe_km: DECIMAL(6,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="136" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r6" value="tahmini_sure_dk: INT U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="158" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rotalar_r7" value="risk_seviyesi: ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="rotalar">
+            <mxGeometry y="180" width="230" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar" value="teslimatlar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="1090" y="380" width="250" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r0" value="&lt;b&gt;PK&lt;/b&gt;  teslimat_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="26" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r1" value="&lt;b&gt;UQ&lt;/b&gt;  takip_kodu: VARCHAR(15)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="48" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r2" value="&lt;b&gt;FK&lt;/b&gt;  musteri_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="70" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r3" value="&lt;b&gt;FK&lt;/b&gt;  dron_id: INT UNSIGNED (NULL)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="92" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r4" value="&lt;b&gt;FK&lt;/b&gt;  pilot_id: INT UNSIGNED (NULL)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="114" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r5" value="&lt;b&gt;FK&lt;/b&gt;  rota_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="136" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r6" value="paket_agirligi_kg: DECIMAL" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="158" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r7" value="paket_turu: ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="180" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r8" value="teslimat_durumu: ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="202" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r9" value="ucret: DECIMAL(8,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="224" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r10" value="talep_zamani: DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="246" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="teslimatlar_r11" value="teslim_zamani: DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="teslimatlar">
+            <mxGeometry y="268" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari" value="bakim_kayitlari" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="1090" y="850" width="250" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r0" value="&lt;b&gt;PK&lt;/b&gt;  bakim_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="26" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r1" value="&lt;b&gt;FK&lt;/b&gt;  dron_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="48" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r2" value="bakim_turu: ENUM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="70" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r3" value="bakim_tarihi: DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="92" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r4" value="aciklama: VARCHAR(255)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="114" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r5" value="maliyet: DECIMAL(8,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="136" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_kayitlari_r6" value="sonraki_bakim_tarihi: DATE" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_kayitlari">
+            <mxGeometry y="158" width="250" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_raporu" value="bakim_raporu  (1:1)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="1450" y="900" width="240" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_raporu_r0" value="&lt;b&gt;PK&lt;/b&gt;  rapor_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_raporu">
+            <mxGeometry y="26" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_raporu_r1" value="&lt;b&gt;FK/UQ&lt;/b&gt;  bakim_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_raporu">
+            <mxGeometry y="48" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_raporu_r2" value="teknisyen: VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_raporu">
+            <mxGeometry y="70" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_raporu_r3" value="rapor_metni: TEXT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_raporu">
+            <mxGeometry y="92" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_raporu_r4" value="rapor_tarihi: DATETIME" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_raporu">
+            <mxGeometry y="114" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_parcalari" value="bakim_parcalari  (M:N)" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="1450" y="620" width="240" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_parcalari_r0" value="&lt;b&gt;PK/FK&lt;/b&gt;  bakim_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_parcalari">
+            <mxGeometry y="26" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_parcalari_r1" value="&lt;b&gt;PK/FK&lt;/b&gt;  parca_id: INT UNSIGNED" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_parcalari">
+            <mxGeometry y="48" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="bakim_parcalari_r2" value="kullanilan_adet: INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="bakim_parcalari">
+            <mxGeometry y="70" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="parcalar" value="parcalar" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=0;resizeParentMax=0;collapsible=0;rounded=0;shadow=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" vertex="1" parent="1">
+            <mxGeometry x="1450" y="360" width="240" height="114" as="geometry" />
+        </mxCell>
+        <mxCell id="parcalar_r0" value="&lt;b&gt;PK&lt;/b&gt;  parca_id: INT UNSIGNED AI" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="parcalar">
+            <mxGeometry y="26" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="parcalar_r1" value="parca_adi: VARCHAR(60)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="parcalar">
+            <mxGeometry y="48" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="parcalar_r2" value="stok_adedi: INT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="parcalar">
+            <mxGeometry y="70" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="parcalar_r3" value="birim_fiyat: DECIMAL(8,2)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="parcalar">
+            <mxGeometry y="92" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="1 : N  (model_id)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="drone_modelleri" target="dronlar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="1 : N  (istasyon_id)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="istasyonlar" target="dronlar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="1 : N  (kalkis_istasyon_id)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="istasyonlar" target="rotalar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="1 : N" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="pilotlar" target="pilot_yetkinlik">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="1 : N  (pilot M:N model)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="drone_modelleri" target="pilot_yetkinlik">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="1 : N  (musteri_id)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="musteriler" target="teslimatlar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="1 : N  (rota_id)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="rotalar" target="teslimatlar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="1 : N  (dron_id (SET NULL))" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="dronlar" target="teslimatlar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="1 : N  (pilot_id (SET NULL))" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="pilotlar" target="teslimatlar">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="1 : N  (dron_id)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="dronlar" target="bakim_kayitlari">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="1 : 1  (bakim_id (1:1))" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERone;endFill=0;rounded=0;" edge="1" parent="1" source="bakim_kayitlari" target="bakim_raporu">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="1 : N" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="bakim_kayitlari" target="bakim_parcalari">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="1 : N  (parca M:N bakim)" style="edgeStyle=entityRelationEdgeStyle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=11;fontColor=#333333;startArrow=ERone;startFill=0;endArrow=ERmany;endFill=0;rounded=0;" edge="1" parent="1" source="parcalar" target="bakim_parcalari">
+            <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
