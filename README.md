@@ -232,9 +232,7 @@ Ekran görüntüleri `docs/ekran-goruntuleri/` klasöründedir:
   edilmesinde kullanılmıştır. Tüm kod ekip tarafından satır satır
   gözden geçirilmiş, test edilmiş ve iş kuralları ekiple birlikte
   tasarlanmıştır.
-- **ER diyagramı:** Yönergede yapay zekâ ile diyagram üretilmesi
-  yönündeki kısıtlama hocanın bildirmesiyle kaldırılmıştır. Bu
-  nedenle diyagram da yapay zekâ desteğiyle `.drawio` formatında
+- **ER diyagramı:** Diyagram da yapay zekâ desteğiyle `.drawio` formatında
   üretilmiş, ekip tarafından draw.io üzerinde incelenip doğrulanmıştır.
 
 ## Ek: Klasör Yapısı
