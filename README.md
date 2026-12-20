@@ -51,10 +51,9 @@ Sistem şu varlıkları yönetir:
 
 ## 3. ER Diyagramı
 
-Diyagram `app.diagrams.net (draw.io)` uyumlu `.drawio` formatında
-yapay zekâ desteğiyle hazırlanmış, ekip tarafından draw.io'da
-açılıp incelenmiştir. Kaynak dosya `docs/er-diyagrami.drawio`,
-görsel kopya `docs/er-diyagrami.png`.
+Diyagram draw.io formatında hazırlanmıştır; `app.diagrams.net`
+üzerinden açılıp düzenlenebilir. Kaynak dosya
+`docs/er-diyagrami.drawio`, görsel `docs/er-diyagrami.png`.
 
 ![ER Diyagramı](docs/er-diyagrami.png)
 
