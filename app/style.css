@@ -1,0 +1,133 @@
+/* MBP 203 - Drone Teslimat Filosu | Arayüz stilleri */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: #f0f2f5;
+    color: #1f2937;
+    line-height: 1.5;
+}
+
+header {
+    background: #123c69;
+    color: #fff;
+    padding: 18px 28px;
+}
+header h1 { font-size: 1.3rem; margin-bottom: 10px; }
+nav a {
+    color: #cfe0f5;
+    text-decoration: none;
+    margin-right: 14px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: .95rem;
+}
+nav a:hover { background: #1d5291; color: #fff; }
+nav a.aktif { background: #f4a300; color: #10243d; font-weight: 600; }
+
+main { max-width: 1200px; margin: 24px auto; padding: 0 20px; }
+section {
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    box-shadow: 0 1px 4px rgba(0,0,0,.08);
+}
+h2 {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    color: #123c69;
+}
+h2 small { color: #7a8699; font-weight: 400; font-size: .8rem; }
+
+table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+th, td { padding: 7px 9px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+thead th, tr:first-child th {
+    background: #eef3fa; color: #123c69; font-weight: 600;
+}
+tr:hover td { background: #f8fafc; }
+
+.badge {
+    color: #fff;
+    font-size: .75rem;
+    padding: 3px 9px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+button {
+    background: #123c69;
+    color: #fff;
+    border: 0;
+    padding: 8px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: .9rem;
+}
+button:hover { background: #1d5291; }
+button.kucuk { padding: 4px 10px; font-size: .78rem; }
+button.yesil   { background: #2e7d32; } button.yesil:hover   { background: #3b9a40; }
+button.kirmizi { background: #c62828; } button.kirmizi:hover { background: #e53935; }
+button.mavi    { background: #1565c0; } button.mavi:hover    { background: #1e88e5; }
+
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: flex-end;
+}
+.form label {
+    display: flex;
+    flex-direction: column;
+    font-size: .8rem;
+    color: #556;
+    gap: 4px;
+}
+.form input, .form select {
+    padding: 7px 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: .9rem;
+    min-width: 180px;
+    background: #fff;
+}
+.form input:focus, .form select:focus { outline: 2px solid #f4a300; }
+
+.basari, .hata, .bilgi, .not {
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: .9rem;
+}
+.basari { background: #e6f4ea; color: #1e6b34; border: 1px solid #b7dfc4; }
+.hata   { background: #fdecea; color: #b3261e; border: 1px solid #f5c6c2; }
+.bilgi  { background: #e8f0fe; color: #174ea6; border: 1px solid #c6dafc; }
+.not    { background: #fff8e6; color: #8a6d1a; border: 1px solid #f2e2ae; font-size: .8rem; }
+
+.bos { color: #6b7280; font-style: italic; }
+.gizli { display: none; }
+.inline { display: inline; }
+.islemler { white-space: nowrap; }
+.islemler form { margin-right: 4px; }
+
+.batarya {
+    display: inline-block;
+    width: 70px;
+    height: 9px;
+    background: #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+.batarya .dolgu {
+    height: 100%;
+    background: linear-gradient(90deg, #2e7d32, #7cb342);
+}
+
+footer {
+    text-align: center;
+    color: #6b7280;
+    font-size: .8rem;
+    padding: 18px;
+}
