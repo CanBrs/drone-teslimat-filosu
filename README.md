@@ -51,8 +51,10 @@ Sistem şu varlıkları yönetir:
 
 ## 3. ER Diyagramı
 
-Diyagram `app.diagrams.net (draw.io)` ile çizilmiştir. Kaynak dosya
-`docs/er-diyagrami.drawio`, görsel kopya `docs/er-diyagrami.png`.
+Diyagram `app.diagrams.net (draw.io)` uyumlu `.drawio` formatında
+yapay zekâ desteğiyle hazırlanmış, ekip tarafından draw.io'da
+açılıp incelenmiştir. Kaynak dosya `docs/er-diyagrami.drawio`,
+görsel kopya `docs/er-diyagrami.png`.
 
 ![ER Diyagramı](docs/er-diyagrami.png)
 
@@ -231,10 +233,10 @@ Ekran görüntüleri `docs/ekran-goruntuleri/` klasöründedir:
   edilmesinde kullanılmıştır. Tüm kod ekip tarafından satır satır
   gözden geçirilmiş, test edilmiş ve iş kuralları ekiple birlikte
   tasarlanmıştır.
-- **Yapay zekâ ile diyagram üretimi:** Yönergedeki kural gereği ER
-  diyagramı ekip üyeleri tarafından **app.diagrams.net (draw.io)**
-  üzerinde elle çizilmiştir; depodaki `er-diyagrami.drawio` dosyası
-  el çiziminden gelmektedir.
+- **ER diyagramı:** Yönergede yapay zekâ ile diyagram üretilmesi
+  yönündeki kısıtlama hocanın bildirmesiyle kaldırılmıştır. Bu
+  nedenle diyagram da yapay zekâ desteğiyle `.drawio` formatında
+  üretilmiş, ekip tarafından draw.io üzerinde incelenip doğrulanmıştır.
 
 ## Ek: Klasör Yapısı
 
